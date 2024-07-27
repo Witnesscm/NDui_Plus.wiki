@@ -20,7 +20,7 @@ WeakAuras2 团队加入了一些代码更改以阻止所有外部代码修改. [
 
 #### 步骤 3️⃣: 加上一行代码
 
-在第 13 行 `Private.regionPrototype = {};` 后加上一行 `WeakAuras.regionPrototype = Private.regionPrototype;`.
+在第 13 行 即 `Private.regionPrototype = {};` 后加上一行 `WeakAuras.regionPrototype = Private.regionPrototype;`.
 
 **修改前**
 ```lua
