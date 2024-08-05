@@ -10,9 +10,9 @@ WeakAuras2 团队加入了一些代码更改以阻止所有外部代码修改. [
 
 ### 修改方法
 
-#### 步骤 1️⃣: 找到 WeakAuras2 文件夹中的 `RegionPrototype.lua`.
+#### 步骤 1️⃣: 找到 WeakAuras2 文件夹中的 `Init.lua`.
 
-一般来说, 这个文件位于 `Interface\Addons\WeakAuras\RegionTypes`
+一般来说, 这个文件位于 `Interface\Addons\WeakAuras`
 
 #### 步骤 2️⃣: 使用记事本或者其他文本编辑器打开文件
 
@@ -20,18 +20,20 @@ WeakAuras2 团队加入了一些代码更改以阻止所有外部代码修改. [
 
 #### 步骤 3️⃣: 加上一行代码
 
-在第 13 行, 即 `Private.regionPrototype = {};` 后加上一行 `WeakAuras.regionPrototype = Private.regionPrototype;`.
+在 `WeakAuras = {}` 后加上一行 `WeakAuras.Private = Private`.
 
 **修改前**
 ```lua
-Private.regionPrototype = {};
+---@class WeakAuras
+WeakAuras = {}
 ...
 ```
 
 **修改后**
 ```lua
-Private.regionPrototype = {};
-WeakAuras.regionPrototype = Private.regionPrototype;
+---@class WeakAuras
+WeakAuras = {}
+WeakAuras.Private = Private
 ...
 ```
 
