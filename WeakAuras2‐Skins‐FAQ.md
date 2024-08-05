@@ -10,9 +10,9 @@ Yes, you can! But you need to do a tiny code change each time after WeakAuras up
 
 ### Solution
 
-#### Step 1️⃣: Find the `RegionPrototype.lua` inside WeakAuras2 folder.
+#### Step 1️⃣: Find the `Init.lua` inside WeakAuras2 folder.
 
-Generally, it should locate in `Interface\Addons\WeakAuras\RegionTypes`
+Generally, it should locate in `Interface\Addons\WeakAuras`
 
 #### Step 2️⃣: Open the file with notepad or other text editor
 
@@ -20,18 +20,20 @@ Right click the file -> `Open with ...` -> Notepad (or other text editor)
 
 #### Step 3️⃣: Add the line
 
-In line 13, after `Private.regionPrototype = {};`, add `WeakAuras.regionPrototype = Private.regionPrototype;`
+In line 8, after `WeakAuras = {}`, add `WeakAuras.Private = Private`
 
 **BEFORE**
 ```lua
-Private.regionPrototype = {};
+---@class WeakAuras
+WeakAuras = {}
 ...
 ```
 
 **AFTER**
 ```lua
-Private.regionPrototype = {};
-WeakAuras.regionPrototype = Private.regionPrototype;
+---@class WeakAuras
+WeakAuras = {}
+WeakAuras.Private = Private
 ...
 ```
 
