@@ -37,11 +37,8 @@ WeakAuras = {}
 ```lua
 ---@class WeakAuras
 WeakAuras = {}
-***
-
 WeakAuras.Private = Private
 ...
 ```
 
 #### Step 4️⃣: Save the file and Reload UI
-
