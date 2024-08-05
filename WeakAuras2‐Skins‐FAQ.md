@@ -6,9 +6,13 @@ WeakAuras2 Team make some changes on code to block all external code changes. [[
 
 ## Can I make it to work again?
 
-Yes, you can! But you need to do a tiny code change each time after WeakAuras updating.
+You can install [[WeakAurasPatched](https://github.com/fang2hou/WeakAurasPatched)] to continue using the WA skin, or manually change the code after each update.
 
-### Solution
+### Install WeakAurasPatched (recommended)
+
+[Download](https://github.com/fang2hou/WeakAurasPatched/wiki/Download)
+
+### Manually change code (not recommended)
 
 #### Step 1️⃣: Find the `Init.lua` inside WeakAuras2 folder.
 
@@ -33,8 +37,11 @@ WeakAuras = {}
 ```lua
 ---@class WeakAuras
 WeakAuras = {}
+***
+
 WeakAuras.Private = Private
 ...
 ```
 
 #### Step 4️⃣: Save the file and Reload UI
+
