@@ -6,9 +6,13 @@ WeakAuras2 团队加入了一些代码更改以阻止所有外部代码修改. [
 
 ## 我可以继续使用这个皮肤吗?
 
-当然可以! 只是每次在更新 WeakAuras2 之后你需要进行一点小小的代码修改.
+你可以安装 [[WeakAurasPatched](https://github.com/fang2hou/WeakAurasPatched)] 来继续使用WA皮肤，或者每次更新后手动修改代码.
 
-### 修改方法
+### 安装 WeakAurasPatched (推荐)
+
+[下载安装](https://github.com/fang2hou/WeakAurasPatched/wiki/%E4%B8%8B%E8%BD%BD)
+
+### 手动修改代码 (不推荐)
 
 #### 步骤 1️⃣: 找到 WeakAuras2 文件夹中的 `Init.lua`.
 
