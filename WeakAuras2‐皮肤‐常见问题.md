@@ -6,11 +6,11 @@ WeakAuras2 团队加入了一些代码更改以阻止所有外部代码修改. [
 
 ## 我可以继续使用这个皮肤吗?
 
-你可以安装 [[WeakAurasPatched](https://github.com/fang2hou/WeakAurasPatched)] 来继续使用WA皮肤，或者每次更新后手动修改代码.
+你可以安装 [[WeakAurasPatched](https://github.com/Witnesscm/WeakAurasPatched)] 来继续使用WA皮肤，或者每次更新后手动修改代码.
 
 ### 安装 WeakAurasPatched (推荐)
 
-[下载安装](https://github.com/fang2hou/WeakAurasPatched/wiki/%E4%B8%8B%E8%BD%BD)
+[下载安装](https://github.com/Witnesscm/WeakAurasPatched/wiki/%E4%B8%8B%E8%BD%BD)
 
 ### 手动修改代码 (不推荐)
 
