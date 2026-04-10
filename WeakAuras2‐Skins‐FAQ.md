@@ -6,11 +6,11 @@ WeakAuras2 Team make some changes on code to block all external code changes. [[
 
 ## Can I make it to work again?
 
-You can install [WeakAurasPatched](https://github.com/fang2hou/WeakAurasPatched) to continue using the WA skin, or manually change the code after each update.
+You can install [WeakAurasPatched](https://github.com/Witnesscm/WeakAurasPatched) to continue using the WA skin, or manually change the code after each update.
 
 ### Install WeakAurasPatched (Recommended)
 
-[Download](https://github.com/fang2hou/WeakAurasPatched/wiki/Download)
+[Download](https://github.com/Witnesscm/WeakAurasPatched/wiki/Download)
 
 ### Manually Change Code (Not Recommended)
 
